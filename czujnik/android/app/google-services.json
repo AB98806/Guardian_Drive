@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "599990480221",
+    "project_id": "guardiandrive-60a3a",
+    "storage_bucket": "guardiandrive-60a3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599990480221:android:2202acd8bbd8412193ccb4",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1PzleiPjfm8TuTIhCgTi_YwgGPWfypRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
